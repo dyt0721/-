@@ -1,12 +1,12 @@
 {
   "doc": {
     "app": "lanchess",
-    "version": "1.3.0",
-    "url": "https://aka.doubaocdn.com/s/OGW8ccKUTw",
+    "version": "1.4.1",
+    "url": "https://aka.doubaocdn.com/s/AVSe8Ky7vD",
     "urls": [],
-    "sha256": "ECF75524225B25BD1537EBAD47F98A685D43035C1D2C340D9D42749DA5CB3664",
-    "notes": "1. 新增「更新说明」：发现新版本时，更新窗口显示本次更新新增内容。\n2. 大厅新增「更新说明」按钮，进入游戏后也能随时查看当前版本说明。\n3. 更新清单新增 notes 字段，每次发布可填写本次更新内容。\n4. 保留 GitHub 仓库备用更新源；主源或主更新包失败时自动切换。\n5. 保留国际跳棋等九种棋。",
+    "sha256": "7B337E1256958891703ED465DCAC2F61992BF8EEEC4105C987E803DA54D8C86D",
+    "notes": "国际跳棋：吃子可选，每次最多吃一枚，不连吃\n跳棋：修正红蓝双方进家目标\n五子棋：获胜时最后一步保持可见\n新增围棋/国际跳棋/跳棋/飞行棋/斗兽棋/军棋实时比分\n认输立即生效；再来一局需对方同意",
     "force": true
   },
-  "sig": "MtI3mlxY27bD+CM1fD6qCwcr2ffQ0jQbKBW6MCiMwG3VRO3/VozAeURN5FhIULLUgUlBqvvZwhfSAy/3GcpYFs8VrZtMoKUfXHuP+t57HBYyNolqI2HyXLBo0TK01bppnndFNKWAxs/RMZH2sx/0MNyilXlW4frT9DV2lP07RUX1U0/eSG+SIAfET/7nhQAD3UeY+RfNU2vEQTrKxBglbMWu8Fv313mSCQXueINMH4nZrf+T6qhzlgc64GuHI9rVLJ9WNKmyzmE6O74UfEnVSchyJxLa9Fcfll6mzUlkBr9LnRVyn2FCWjdnUqJI9VTNax8C+3lHbOWiOWK8I3+vtQ=="
+  "sig": "mebi/8AHYtTUJAFFJIyJMVo6PXbM2IMaO+lK1elp+1K8mOZxlBekN5erEg9Zqsb637yoX6RnQUf4W/Yw1JMOiiwot39HPASxtX4lgM9JNiTXRqydtkM2fEq2JJ9Z41Ok5/cFBVgMpnOdU9mLDdLiOg+3UW8/xfXllc8kZw4GJsHKQt/rPKsi1hKFquU3HLD7Fe7726BfmcWJEtNSZ2ifM6mCRrt+9UPdShh63OP7oYtoJKQYg6VCkdR0pVvs+xetl6GFqAeZvfowjefSrKLLD3HU8Fzanfj1cEiI9bGrXKjOApxQYf8UbmmbSSTzxVmH4kmBEw0l2KpD3Jtb3ipO2w=="
 }
