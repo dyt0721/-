@@ -1,12 +1,12 @@
 {
   "doc": {
     "app": "lanchess",
-    "version": "1.5.0",
-    "url": "https://aka.doubaocdn.com/s/1wujFPUt9Q",
+    "version": "1.5.1",
+    "url": "https://aka.doubaocdn.com/s/khFzwRghCm",
     "urls": [],
-    "sha256": "4F83E1328B5F77F44FBE7108DF4BCB09C5E30E28CB56DA36E1F843B260E7E49C",
-    "notes": "新增斗地主：3 人一副牌、4 人两副牌，支持叫分、底牌、炸弹与倍数；所有对局右侧栏收窄；斗地主发牌/出牌/炸弹/胜利动画帧率提高；保留历史对局、当前对局、好友与延迟显示。",
+    "sha256": "0B0C4CB9F5F2955AC295D5ACD66F475B8FF08589E938B5DDA5A963B1323846A5",
+    "notes": "修复对局内邀请好友：邀请按钮不再变灰点不动，房间满/未连接/对局中会提示原因；有人离开自动腾座，中途离开可结束本局重新招人，补满自动开新局；新增复制房间码（顶栏、邀请窗口、当前对局、点房间码都可复制）。",
     "force": true
   },
-  "sig": "ay8wzvY8ypK275OieVO/P2UGJYE666VFrOpDQ3XH0brczUpapEidNIbBFXBQwaBWJQ2mW7WZKrIt//7rTfYbGD9F3DRneof7fZRlNyhNcvrylKRTKG95AFbwSFfBdxPutZ5dx9+zIL7uGEmfXXVIQ0BvRUTprEu19IQ2A7VnVs4FgxaGfc1A/ZFBYf5qqOjmOWZ6bIOOxxdaXOaf6uDUBqVsZ99JL2C2oHrS7dkiizFvxV1EWQ6pJHjH0QhGTf7OWAiFZTrP8advNDk3yHvAPyQ87MKCHs+yfA2AfEnHWmWlRpUaLILUCi+pwNoZ/MtHUAV+hcRWCMROKX/EKDA3Eg=="
+  "sig": "I7nEFLhkKE27UNEGQzhucK4Vnqi2O1lwAtl7ptoqggcXYXKdRpw9/V3WgALRz4XjZDu2Xh1gjFV4RG/2U72W/ZJd5YekSsfhCgkyt4GUPPN9KKA/Uo87JQ+kncGPA7V4EeRlpdbje52iwoxYGkVK5yQdK982Er8SI21VIHptRGEm06OTzl0R6sxQE8/QxUfGQrNhRLv755klRTZrAUZjC6uv0ovbwuRLujz8pFI52ukO7WNByORVykvnbY5xuRbVBU04xAZ66xeE2cPPEUovOnhPLUsWyKceuIGPRuFA2HN6ZbIng9QiSogoC2MeryEGJPl0j7b1XuFPq03MapKlTA=="
 }
