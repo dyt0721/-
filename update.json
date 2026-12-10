@@ -1,0 +1,12 @@
+{
+  "doc": {
+    "app": "lanchess",
+    "version": "1.2.0",
+    "url": "https://aka.doubaocdn.com/s/nRvmUquzwH",
+    "urls": [],
+    "sha256": "4901A55A12DB529FF94C63CD377AEE8141B9753A984486450D679201454DA4D1",
+    "notes": "1.2.0：新增 GitHub 仓库备用更新源，主源或主包不可用时自动切换；保留国际跳棋。",
+    "force": true
+  },
+  "sig": "SX4vScVxV0UnI+3vDbqiLllk8WePud9fH7/xaqOL28DUJl7jHRqwHo5aCpTGEXFG0sn0g9wFKyeBgJyoEAKAAJQuh71agshnfSn6p5sujGtU/slNqkWPvisxtYtHFN3CAvXqZAAbCc9+kDsW+P4m0PUwHcIli03f5W4WA9U6IaqfficAmFYP0I2gz2AzMRKRba+RgF6WWxr4ktLRZQZZkD3fMtRyq2hp+/Hw1ljOyMlXi7/jf+f3em5XaKoiicxXi8EFQEVhWmCRxbS1tGGeDi/c5y7N1gt156OAkGAZeE/YamlmS93jFNG63Nd1/eDw51OmQulAE0dokSUXqvaO2A=="
+}
