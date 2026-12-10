@@ -1,12 +1,12 @@
 {
   "doc": {
     "app": "lanchess",
-    "version": "1.4.2",
-    "url": "https://aka.doubaocdn.com/s/95e5eAgqgY",
+    "version": "1.5.0",
+    "url": "https://aka.doubaocdn.com/s/1wujFPUt9Q",
     "urls": [],
-    "sha256": "329262AC3B834FE38488885168D87828B593206E0E6961EFE89673AFC70356FE",
-    "notes": "新增历史对局：对局结束自动保存，可查看棋谱并逐步复盘；对局中新增“对局”窗口，实时显示玩家、轮次、比分和完整棋谱；修复五子棋再来一局后彩带残留；悔棋同一方 10 秒内只能申请一次；飞行棋走满 52 格环道后进入同色胜利通道。",
+    "sha256": "4F83E1328B5F77F44FBE7108DF4BCB09C5E30E28CB56DA36E1F843B260E7E49C",
+    "notes": "新增斗地主：3 人一副牌、4 人两副牌，支持叫分、底牌、炸弹与倍数；所有对局右侧栏收窄；斗地主发牌/出牌/炸弹/胜利动画帧率提高；保留历史对局、当前对局、好友与延迟显示。",
     "force": true
   },
-  "sig": "klakhWtwuTkJZbKn3XXEAjlaPaSIVmBn4TukL2EgIy5LWGvXe5ipQnCP9bVK0j3gYIeCsPnxIRuZ/iw0ewBhmqnj4yvehFmslSW+GYDL0OJyFVearw1mx0JjxLMYi2zbeAGRZiqBRB0XYkqldwpgpu6hYtYmcML/8xlIrAoyaJLhIy2+celzi/4h/kOFfCd2gpMOgfnbkK6yJwUJo0MHvDQoxum8Vr/8hMM+ptp9Gyp3TmpEM0q5Mw8pfy2TZf2CZB75X3TqPIKNOQWkJWi26bl+/ehyQWIyJ47nsfF1I65UbgLi29niyEqZI61qSjOqFd2EkmM3OPUVqV/mYK8Hug=="
+  "sig": "ay8wzvY8ypK275OieVO/P2UGJYE666VFrOpDQ3XH0brczUpapEidNIbBFXBQwaBWJQ2mW7WZKrIt//7rTfYbGD9F3DRneof7fZRlNyhNcvrylKRTKG95AFbwSFfBdxPutZ5dx9+zIL7uGEmfXXVIQ0BvRUTprEu19IQ2A7VnVs4FgxaGfc1A/ZFBYf5qqOjmOWZ6bIOOxxdaXOaf6uDUBqVsZ99JL2C2oHrS7dkiizFvxV1EWQ6pJHjH0QhGTf7OWAiFZTrP8advNDk3yHvAPyQ87MKCHs+yfA2AfEnHWmWlRpUaLILUCi+pwNoZ/MtHUAV+hcRWCMROKX/EKDA3Eg=="
 }
