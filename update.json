@@ -1,12 +1,12 @@
 {
   "doc": {
     "app": "lanchess",
-    "version": "1.5.1",
-    "url": "https://aka.doubaocdn.com/s/khFzwRghCm",
+    "version": "1.5.2",
+    "url": "https://aka.doubaocdn.com/s/v858PNjy66",
     "urls": [],
-    "sha256": "0B0C4CB9F5F2955AC295D5ACD66F475B8FF08589E938B5DDA5A963B1323846A5",
-    "notes": "修复对局内邀请好友：邀请按钮不再变灰点不动，房间满/未连接/对局中会提示原因；有人离开自动腾座，中途离开可结束本局重新招人，补满自动开新局；新增复制房间码（顶栏、邀请窗口、当前对局、点房间码都可复制）。",
+    "sha256": "03A6DFECF305246A839F01F928134B8FCC07D47C0AAF36526AC32FF88F252A64",
+    "notes": "新增中继自动测速：启动时并行探测公共中继，房主优先选往返最快的节点，房间码携带节点信息，客人自动连同一中继；互联网和局域网连接启用 TCP_NODELAY，减少小消息延迟。保留邀请修复与复制房间码。",
     "force": true
   },
-  "sig": "I7nEFLhkKE27UNEGQzhucK4Vnqi2O1lwAtl7ptoqggcXYXKdRpw9/V3WgALRz4XjZDu2Xh1gjFV4RG/2U72W/ZJd5YekSsfhCgkyt4GUPPN9KKA/Uo87JQ+kncGPA7V4EeRlpdbje52iwoxYGkVK5yQdK982Er8SI21VIHptRGEm06OTzl0R6sxQE8/QxUfGQrNhRLv755klRTZrAUZjC6uv0ovbwuRLujz8pFI52ukO7WNByORVykvnbY5xuRbVBU04xAZ66xeE2cPPEUovOnhPLUsWyKceuIGPRuFA2HN6ZbIng9QiSogoC2MeryEGJPl0j7b1XuFPq03MapKlTA=="
+  "sig": "ckIj8gcbPiL0UPjiL6Vmz3IHn7K8eSheg3Ghqy1giunRVTh2As56pPMsz+gSL4+lHvRspY73Y+T96xgB01vIKELCLxlMlA9HLH5GZreg+pryLK19CCWHa/1FYKm7WVlmkDP0luRfdFWppM+oMHVEpX+HloES+2fhi6XJtJEAzPnZIoZurU+WX7hE32FD6+if09pPjjWN/PgQotYSgcr77btS9MvNBF3GUY33CBKPP1gnL3OYJWUseuc8hEuQn4yYR2pJXfH3ja/MvmnS55OjI/g4Yg1xMgRBxwhlq42tKwkw1sSuYkQGGNglCdS2chvd1dTpRSOz+q8hBIzxo4WPMw=="
 }
