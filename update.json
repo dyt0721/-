@@ -1,12 +1,12 @@
 {
   "doc": {
     "app": "lanchess",
-    "version": "1.4.1",
-    "url": "https://aka.doubaocdn.com/s/AVSe8Ky7vD",
+    "version": "1.4.2",
+    "url": "https://aka.doubaocdn.com/s/95e5eAgqgY",
     "urls": [],
-    "sha256": "7B337E1256958891703ED465DCAC2F61992BF8EEEC4105C987E803DA54D8C86D",
-    "notes": "国际跳棋：吃子可选，每次最多吃一枚，不连吃\n跳棋：修正红蓝双方进家目标\n五子棋：获胜时最后一步保持可见\n新增围棋/国际跳棋/跳棋/飞行棋/斗兽棋/军棋实时比分\n认输立即生效；再来一局需对方同意",
+    "sha256": "329262AC3B834FE38488885168D87828B593206E0E6961EFE89673AFC70356FE",
+    "notes": "新增历史对局：对局结束自动保存，可查看棋谱并逐步复盘；对局中新增“对局”窗口，实时显示玩家、轮次、比分和完整棋谱；修复五子棋再来一局后彩带残留；悔棋同一方 10 秒内只能申请一次；飞行棋走满 52 格环道后进入同色胜利通道。",
     "force": true
   },
-  "sig": "mebi/8AHYtTUJAFFJIyJMVo6PXbM2IMaO+lK1elp+1K8mOZxlBekN5erEg9Zqsb637yoX6RnQUf4W/Yw1JMOiiwot39HPASxtX4lgM9JNiTXRqydtkM2fEq2JJ9Z41Ok5/cFBVgMpnOdU9mLDdLiOg+3UW8/xfXllc8kZw4GJsHKQt/rPKsi1hKFquU3HLD7Fe7726BfmcWJEtNSZ2ifM6mCRrt+9UPdShh63OP7oYtoJKQYg6VCkdR0pVvs+xetl6GFqAeZvfowjefSrKLLD3HU8Fzanfj1cEiI9bGrXKjOApxQYf8UbmmbSSTzxVmH4kmBEw0l2KpD3Jtb3ipO2w=="
+  "sig": "klakhWtwuTkJZbKn3XXEAjlaPaSIVmBn4TukL2EgIy5LWGvXe5ipQnCP9bVK0j3gYIeCsPnxIRuZ/iw0ewBhmqnj4yvehFmslSW+GYDL0OJyFVearw1mx0JjxLMYi2zbeAGRZiqBRB0XYkqldwpgpu6hYtYmcML/8xlIrAoyaJLhIy2+celzi/4h/kOFfCd2gpMOgfnbkK6yJwUJo0MHvDQoxum8Vr/8hMM+ptp9Gyp3TmpEM0q5Mw8pfy2TZf2CZB75X3TqPIKNOQWkJWi26bl+/ehyQWIyJ47nsfF1I65UbgLi29niyEqZI61qSjOqFd2EkmM3OPUVqV/mYK8Hug=="
 }
