@@ -1,0 +1,12 @@
+{
+  "doc": {
+    "app": "lanchess_android",
+    "version": "2.0.4",
+    "url": "https://aka.doubaocdn.com/s/tGyFxQW0Z7",
+    "urls": [],
+    "sha256": "6FE57E1866825D4BB27EF867D091CA78A6843CFABABE57122E1DA2AB1B883835",
+    "notes": "中国象棋：双方只剩将帅时自动判和，修复残局无法结束的问题。",
+    "force": true
+  },
+  "sig": "oViP2wIGjfV3agnlzBAv0gs1lUHKiqXRJKHqjLUFzKp7a6rMgdFe/ur8nlD5/ub0y6VYiagsUr2e+cuw5aS1hwGdACGGXWq013I0KeRY4+4JYlfWilC8LKUozjnbQewKnDdRMNDH6XPXzF4cgpE6PBf9U8s6tNzPORDmqNkizvJvw1MjTGyXsvsrzrpRle7Ts1XuJRWZhjkNw8cuOQ4n7tO/IktPcgqpec7tqr1dW6ppnq5AIyoNh41k6WoH32XwMHdrcAGU3fULtXxZqk2hnKmPWGMuF3lWV/lVGLVl8PJi9IBhM6Ss55tDfvk8Rjj+38D83sClqAG6h+ZbdVAepw=="
+}
