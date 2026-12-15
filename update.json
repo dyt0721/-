@@ -1,12 +1,12 @@
 {
   "doc": {
     "app": "lanchess",
-    "version": "1.5.2",
-    "url": "https://aka.doubaocdn.com/s/v858PNjy66",
+    "version": "1.6.6",
+    "url": "https://aka.doubaocdn.com/s/QW27rjP92U",
     "urls": [],
-    "sha256": "03A6DFECF305246A839F01F928134B8FCC07D47C0AAF36526AC32FF88F252A64",
-    "notes": "新增中继自动测速：启动时并行探测公共中继，房主优先选往返最快的节点，房间码携带节点信息，客人自动连同一中继；互联网和局域网连接启用 TCP_NODELAY，减少小消息延迟。保留邀请修复与复制房间码。",
+    "sha256": "EDD7B8E8D3EF7DC1568DEBD3B051AC762BC2612CF2229217A1745C1E65DCF7EB",
+    "notes": "中国象棋：双方只剩将帅时自动判和，修复残局无法结束的问题。",
     "force": true
   },
-  "sig": "ckIj8gcbPiL0UPjiL6Vmz3IHn7K8eSheg3Ghqy1giunRVTh2As56pPMsz+gSL4+lHvRspY73Y+T96xgB01vIKELCLxlMlA9HLH5GZreg+pryLK19CCWHa/1FYKm7WVlmkDP0luRfdFWppM+oMHVEpX+HloES+2fhi6XJtJEAzPnZIoZurU+WX7hE32FD6+if09pPjjWN/PgQotYSgcr77btS9MvNBF3GUY33CBKPP1gnL3OYJWUseuc8hEuQn4yYR2pJXfH3ja/MvmnS55OjI/g4Yg1xMgRBxwhlq42tKwkw1sSuYkQGGNglCdS2chvd1dTpRSOz+q8hBIzxo4WPMw=="
+  "sig": "DA1tdxn4ywbw5/PQWXwu9H7U5t1/upkf4mt7q7VbF62NsMnI+Z3pz60G3mTqS0LoRe/i3T7OouL9djtE9p9EF52Ho8NVYgJmncdElLKgfHBWfBHhYoWXRYgUBbQTi2VP79KLKfrn40q0UAm0voeqIy//ahiR0kDSwluPn8iQYLBWPRsBAaiYasmQa4aeet248KEaOIewkdERgUIHyZG+A55w4xmACuiXCj4Y9FhtEd3r0PjbqW3IuLitOZznY12iCyCI5Je9ZsWMAxLNoD0LlfRla0pxjNSuuKZNDZqTB1qhscN3Ippwuer+/cM7KksUSBZrtJ7s/1hngCpPdBu2tA=="
 }
